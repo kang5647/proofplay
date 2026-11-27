@@ -3,7 +3,7 @@
   "format": "1920x1080 caption-led edited actual UI captures; silent; timing is editorial, not a latency benchmark",
   "practice": "Local practice captures of revised UI; no transactions",
   "recordedAccount": "AJaeHeu8QwAgBFyG5CvxU4VNuqEP5D8kBD3noJuXt8vW",
-  "originalOnchainRecording": "../proofplay-onchain-recording.mp4",
+  "originalOnchainRecording": "https://github.com/kang5647/proofplay/releases/download/demo-v1/proofplay-onchain-recording.mp4",
   "scenes": [
     {
       "start": 0,

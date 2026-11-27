@@ -95,3 +95,10 @@ Devnet only. No cash value, entry fees, gambling, tradeable token or real-money 
 Play and settle before the 24-hour invitation deadline. An earned reward remains claimable for another 24 hours after that deadline; after the grace period the sponsor can reclaim it. An unsuccessful settled run can be refunded immediately. Fees and account rent are not returned as part of the reward refund.
 
 Built for Solana Blitz V10, 20–27 November 2026, with AI coding assistance. [Attribution](docs/ATTRIBUTION.md) · MIT.
+
+
+## Hosting and demo media
+
+Canonical source: https://github.com/kang5647/proofplay . The `main` branch contains source, tests and submission documentation. GitHub Pages serves the built `gh-pages` branch. Demo video binaries are GitHub Release assets under `demo-v1`, outside Git history and outside the source checkout.
+
+Run `npm ci`, `npm test`, and `npm run build` before publishing the generated `dist/` contents to `gh-pages`. `deployment/pages-workflow.yml` preserves the Actions workflow template; it is not active because the current GitHub authorization lacks workflow-write scope. If enabling Actions later, move it to `.github/workflows/pages.yml` with appropriate authorization and switch Pages to workflow deployment.
