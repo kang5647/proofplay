@@ -1,0 +1,57 @@
+{
+  "durationSeconds": 73.61,
+  "format": "1920x1080, edited actual UI captures; timing is editorial, not a latency benchmark",
+  "voice": "macOS Samantha, synthetic narration",
+  "browserRun": "HTXraktf2MnKxKQNrF2GA3paLQ2asmeMPDAVCjKLLm6Z",
+  "scenes": [
+    {
+      "label": "THE PROMISE",
+      "start": 0,
+      "duration": 7.75,
+      "narration": "A community challenge should end with a reward, not an argument about a score. ProofPlay puts the promise into the program.",
+      "capture": "00-funded.png"
+    },
+    {
+      "label": "01 / RESERVE",
+      "start": 7.75,
+      "duration": 8.94,
+      "narration": "The host reserves a reward for one invited wallet. This is a real devnet invitation, using test tokens only, with no cash value.",
+      "capture": "00-funded.png"
+    },
+    {
+      "label": "02 / PLAY",
+      "start": 16.7,
+      "duration": 15.75,
+      "narration": "The player authorizes one temporary session. Then every move is checked on MagicBlock, without another wallet popup. Deliver four parcels and return home within forty moves. The browser never uploads a score. The program computes completion from the route.",
+      "capture": "moves"
+    },
+    {
+      "label": "03 / SETTLE",
+      "start": 32.44,
+      "duration": 7.94,
+      "narration": "Twenty eight moves later, the route is complete. Finishing commits the result back to Solana before the reward becomes claimable.",
+      "capture": "02-settled.png"
+    },
+    {
+      "label": "04 / CLAIM",
+      "start": 40.38,
+      "duration": 8.34,
+      "narration": "Claiming pays the invited wallet directly from escrow. This is the actual browser run, and its transaction receipt is included.",
+      "capture": "03-claimed.png"
+    },
+    {
+      "label": "05 / TRY TO BREAK IT",
+      "start": 48.72,
+      "duration": 13.52,
+      "narration": "The separate validation run also tried eight invalid actions. Wrong players, replayed moves, early refunds, and duplicate claims were rejected on chain. A read only verifier checks the route and exact payout.",
+      "capture": "05-refusals.png"
+    },
+    {
+      "label": "PLAY / INSPECT / VERIFY",
+      "start": 62.23,
+      "duration": 11.38,
+      "narration": "Try the game, inspect the source, and replay the proof. Built with MagicBlock for Solana Blitz. Devnet only. This verifies valid play, not human identity.",
+      "capture": "04-proof.png"
+    }
+  ]
+}

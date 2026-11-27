@@ -1,0 +1,139 @@
+{
+  "network": "solana-devnet",
+  "challenge": "HTXraktf2MnKxKQNrF2GA3paLQ2asmeMPDAVCjKLLm6Z",
+  "description": "Actual browser-driven self-funded invitation: created, delegated, 28 moves, settled and claimed. Screenshots in the demo depict this run.",
+  "links": [
+    {
+      "label": "Inspect challenge account ↗",
+      "url": "https://explorer.solana.com/address/HTXraktf2MnKxKQNrF2GA3paLQ2asmeMPDAVCjKLLm6Z?cluster=devnet"
+    },
+    {
+      "label": "Reward paid to player\nSolana devnet · 3cBjA…j4t8",
+      "url": "https://explorer.solana.com/tx/3cBjAPpcDCAnJR1TtiLGhQcWXU1ta6hwwJEN4Srfmn99zUtaH9HyxDb294iwUUo2MJvA5tCyBh9bCCqr5vnrj4t8?cluster=devnet"
+    },
+    {
+      "label": "Result committed · undelegation requested\nMagicBlock ER · 36wkV…nqSC",
+      "url": "https://explorer.solana.com/tx/36wkVWBJJHgpZiLLLDLinbrAWpmhYbomSjSsqNCdA7i2n21Nir8JtdDKeJqAtWpfNhzajBbVi92BcKM2L33vnqSC?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 28\nMagicBlock ER · CEyKU…9z4G",
+      "url": "https://explorer.solana.com/tx/CEyKUAQuXRWmWA7qka5tU3nEL2j8vXa8uyMVqrQhsMtePMpxYMiMJzhG3CmewhJxANMzpg1ptWBRUKq7deF9z4G?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 27\nMagicBlock ER · 61bWP…oRut",
+      "url": "https://explorer.solana.com/tx/61bWPYAT75uUK48XHdAT2pm8iGEJVEyuw3YctrSoTu7d6xrj2uQTz1uYeMwEdvgHNW2h5Rf18aJZ2zymG24FoRut?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 26\nMagicBlock ER · 4dnHo…8GjM",
+      "url": "https://explorer.solana.com/tx/4dnHogToAUkwD5k935Ne52TRa17B6zQ6G3RbCYSDL7tyv73dY6upEZezb7dB4ZnUyXC3o4caqr5KhdCVcohu8GjM?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 25\nMagicBlock ER · 4euPf…aQoJ",
+      "url": "https://explorer.solana.com/tx/4euPfhV19K31PsYJGoxEkbqAggpsb25HoLsu92doHGRDtkW8w7bnPFQ4vbZJkqstxwqSD1ssWWgfa61bhC1PaQoJ?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 24\nMagicBlock ER · 4KKfL…S6et",
+      "url": "https://explorer.solana.com/tx/4KKfLMRMCSRQ4jDirLZAfk9ss3e3hfKCxbwsQs9D9fJmdydVntiypJVe7ZvcWDGmAYk9zNysNmMEj8ucZKZeS6et?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 23\nMagicBlock ER · 3HoAA…ieWB",
+      "url": "https://explorer.solana.com/tx/3HoAASNTed2wEo3Rhucd96uiYi84ubhuV3dnvFJLpW2Q2pZmSzsG77BXtguGKG7GruZqhY7xdAZ1F15Z15tYieWB?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 22\nMagicBlock ER · 4pcuM…f6KB",
+      "url": "https://explorer.solana.com/tx/4pcuMfjbfUtHKiJLQucEEh6JmTjm6xxnDAzFAJKyHBQCFicKW9k4QtzTNvXgs4gVfzE64AsitobARUNtJ3df6KB?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 21\nMagicBlock ER · 28ZFD…U4nZ",
+      "url": "https://explorer.solana.com/tx/28ZFDZL15pEEb1wzMfuQZuB6NpqCK1CwAXuPjt4hdLj1gYuug2uWc3sSXn65g4R4mTVdfoDSiGL41dTegHRzU4nZ?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 20\nMagicBlock ER · 4qUXz…KYsm",
+      "url": "https://explorer.solana.com/tx/4qUXzG2C4APp2YTb2zrXYW4mEMZquCZx2YK2sxR8V9wyChshTfb7S4o1DhtBWqmNDDjGFz5DPNSDhAsHQ3jsKYsm?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 19\nMagicBlock ER · 2pZ6j…MkNg",
+      "url": "https://explorer.solana.com/tx/2pZ6jSLrT9693uq9r3EJVxN8zAEkRUAJcFL3YEEEMJPoCviTMUShFX3j3Fe1y4KwMa9CG4QfKozzqquzhxPxMkNg?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 18\nMagicBlock ER · 2Uj15…WHZx",
+      "url": "https://explorer.solana.com/tx/2Uj15pNWqZRYsn3wdMr8BgtTzt94gixQCF31F6G82GPyw8xMLPt3YjoXHgtkiNHEaGr2byxeML1RN53HSRntWHZx?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 17\nMagicBlock ER · 5H3X4…5NDE",
+      "url": "https://explorer.solana.com/tx/5H3X4VSpkPpBJ7XSTKp3cH8H9g4BWber1SzeH8vTrM3NHEBWLWUwgXX6rCWpR4y84q4E2Jtk31ALCyQDmPFx5NDE?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 16\nMagicBlock ER · 3QCns…BgWv",
+      "url": "https://explorer.solana.com/tx/3QCnsN26Y8Uk5Rcau8QTTMMoxoJw3JT2LvxXGo1yz13FJ4jn9xbBW6gYH9Asbcm4j1TPW5EDQ5dr3vrfBB8eBgWv?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 15\nMagicBlock ER · jZd8f…aF8k",
+      "url": "https://explorer.solana.com/tx/jZd8f3UegzSjgxD5fvcLHfnGuUkcLPRfK7464Ah2a6wNpn6SSt2QJp7FpSqjxRZA2VXWx9fE5Lyirb7pP61aF8k?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 14\nMagicBlock ER · 2aWiX…PXHE",
+      "url": "https://explorer.solana.com/tx/2aWiXBhQBirHuDx4j6PcHRQmkVZXRaCavVq7z28ePmvp12HVP1MfJBRWdZ9cUmC45mdoJDn1Mo8kv5yBuUAvPXHE?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 13\nMagicBlock ER · 358BN…Pm1F",
+      "url": "https://explorer.solana.com/tx/358BNhr3ax4mNi4MEgTRai6vkNdtg5RD382b54cmKJym3Dab7ADRwGaWSTKcy4RGYNi9gR1eS1ZCMi9ReVJMPm1F?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 12\nMagicBlock ER · 2actN…qHWn",
+      "url": "https://explorer.solana.com/tx/2actNXm9xZ1SoNPNi2jnkPCvMebrUxkapPdyecYpNAtVZ62iWUPW8KE9MWsn6VXe6nkxTN78PwF7LmVVryGCqHWn?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 11\nMagicBlock ER · 4djz7…gTai",
+      "url": "https://explorer.solana.com/tx/4djz7PXsrMxbQqFYEneoQ1rTP87RC227yPpALn2M11YcfKa18bgG7rDCx4SN78UZiWbuEbSuR4HJidSsmU1FgTai?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 10\nMagicBlock ER · 2YvzU…to7s",
+      "url": "https://explorer.solana.com/tx/2YvzUDMrWvkgp8GuCFhHuUMb2EeBgkEb5koFNySjDi3DwLHuRxZrP5CsUWihfnEXi7FWbU3xQdLRUKN3nJhNto7s?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 9\nMagicBlock ER · Y6iGH…2Rsc",
+      "url": "https://explorer.solana.com/tx/Y6iGHspwcntw6ot5mQRksnPJFfowz7yX7n9u2bjLp94yyCGWruxtuR6qbu6penHNgSzUseM5JqjtEiYpk2c2Rsc?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 8\nMagicBlock ER · 4hHyg…HMmR",
+      "url": "https://explorer.solana.com/tx/4hHyggggTuVGGFrhGm79njAPbxdFGaCs2VchGzKRSZgsbvUqqPCXmJYcCKEBPLMxLcqbDTChUW1CyAo3NX9THMmR?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 7\nMagicBlock ER · 2gBtY…r9u1",
+      "url": "https://explorer.solana.com/tx/2gBtYgfE16ukZHmNA9Sc5H64mVXPJ4N2C8mJD1raWE61J17bfjPQkQmoQg1tVR4rikHyNPedYpQj3ha7eKRgr9u1?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 6\nMagicBlock ER · 95Anp…5seC",
+      "url": "https://explorer.solana.com/tx/95AnpeLbi1hFrLLEw4TFRcdc4gycr2DoGZSz1KVqfdUDNNQoAHYPMo9Pw5fWdJRhkDXq5AzqCSLgyTxUkjg5seC?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 5\nMagicBlock ER · 44EZp…FoPr",
+      "url": "https://explorer.solana.com/tx/44EZpZATP9zmVeJ2yFWM3DPkRW5AzaHnrrDAzuNi35hbVjPu4bnoHjR5jBqmDJHgdNf3YihyDdWrS5HD4TdUFoPr?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 4\nMagicBlock ER · 4T5h6…MNbo",
+      "url": "https://explorer.solana.com/tx/4T5h6pbCX4A8xf2hD7sEe67i4nMjx9tqrwTPgv3R7uf6iU5NwmSLMkEdSswVECTKMGHsi6KWoMTu2PCjSHfEMNbo?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 3\nMagicBlock ER · 5GNnG…BiJM",
+      "url": "https://explorer.solana.com/tx/5GNnGsLbkuVT3ngwAom66F9aZ7QQwfJvhsbo88R4V9fab4Z1ChKX3niqFo9pmQ5nEZmhYJLzfgZjvpcohfTHBiJM?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 2\nMagicBlock ER · 4wDxh…9Qug",
+      "url": "https://explorer.solana.com/tx/4wDxhXcbUDRkf4rZeZQV9ENGV4QDYGKpJJDnAQDLswjiECsCLsvb7tEWFSEj7v1dpNMGfvbRY2suDBzEk3sP9Qug?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Move 1\nMagicBlock ER · 3KeSv…TFwK",
+      "url": "https://explorer.solana.com/tx/3KeSvyuTAgYrGNzAB12KczhNtT7Voj3YcoQCQVvFa9yrDWtFMkZbruDYJy1VhRnAcTz5S6BGph69f94LR4jCTFwK?cluster=custom&customUrl=https%3A%2F%2Fdevnet-as.magicblock.app"
+    },
+    {
+      "label": "Session started · delegated\nSolana devnet · 2ckDV…Fion",
+      "url": "https://explorer.solana.com/tx/2ckDVwmxgD4dojfkZLDnPT6SrHnbZsVYpxmCoEsa3h5BW6eMJcVMt8Xbw3qucamjqLuEZEePwMEQbB5SRuyRFion?cluster=devnet"
+    },
+    {
+      "label": "Reward escrowed\nSolana devnet · 5ToQy…FXbe",
+      "url": "https://explorer.solana.com/tx/5ToQyWGaLrEkSKjaSqP7dH2krFnnQYLdQMcLzpFTYiUYy4Lz9xig21SQMj1W3M4ubMaUVxV5VvQ3N7LjbFEKFXbe?cluster=devnet"
+    }
+  ]
+}

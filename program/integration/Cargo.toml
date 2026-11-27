@@ -1,0 +1,17 @@
+[package]
+name="proofplay-integration"
+version="0.1.0"
+edition="2021"
+[workspace]
+[dev-dependencies]
+magicsvm = "0.3.0"
+anchor-lang = "=1.0.2"
+proofplay = {path="..",features=["no-entrypoint"]}
+solana-address = "~2.6.1"
+solana-hash = "~4.5.0"
+solana-instruction = { version = "~3.4.0", features = ["bincode"] }
+solana-keypair = "3.1.2"
+solana-message = "4.2.4"
+solana-signer = "3.0.1"
+solana-transaction = { version = "4.1.5", features = ["verify"] }
+ephemeral-rollups-sdk={version="0.16.2",features=["anchor"]}

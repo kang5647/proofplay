@@ -1,0 +1,20 @@
+{
+  "verified": true,
+  "checkedAt": "2026-11-25T16:23:58.024Z",
+  "network": "devnet",
+  "program": "CDszfAGqEWTviKM6m49Gqy6D39BwDFwYDsrSYc49hw3R",
+  "challenge": "AJaeHeu8QwAgBFyG5CvxU4VNuqEP5D8kBD3noJuXt8vW",
+  "moves": 28,
+  "rewardLamports": 10000000,
+  "claimSignature": "3EXUQZzdL8mksen43Mke8UZiaLnw6tLBGpXCNw3etwMBU29iZFUB9RakV9FPohvGEWqfqrRS38UABL9RXZYx64EC",
+  "checks": [
+    "executable program",
+    "derived account",
+    "finalized claimed state",
+    "independent legal route replay",
+    "exact successful payout",
+    "base-layer failure transactions",
+    "MagicBlock delegation CPI"
+  ],
+  "limits": "RPC-trusted reads; not a cryptographic light client. Historical ER transaction retention is separate from finalized base-layer state."
+}

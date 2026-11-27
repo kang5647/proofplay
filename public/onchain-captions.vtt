@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.377
+A community challenge should end with a reward, not an argument
+
+00:00:03.377 --> 00:00:06.754
+about a score. ProofPlay puts the promise into the program.
+
+00:00:07.754 --> 00:00:10.401
+The host reserves a reward for one invited wallet. This is
+
+00:00:10.401 --> 00:00:13.048
+a real devnet invitation, using test tokens only, with no cash
+
+00:00:13.048 --> 00:00:15.695
+value.
+
+00:00:16.695 --> 00:00:20.382
+The player authorizes one temporary session. Then every move is checked
+
+00:00:20.382 --> 00:00:24.068
+on MagicBlock, without another wallet popup. Deliver four parcels and return
+
+00:00:24.068 --> 00:00:27.754
+home within forty moves. The browser never uploads a score. The
+
+00:00:27.754 --> 00:00:31.440
+program computes completion from the route.
+
+00:00:32.440 --> 00:00:35.912
+Twenty eight moves later, the route is complete. Finishing commits the
+
+00:00:35.912 --> 00:00:39.383
+result back to Solana before the reward becomes claimable.
+
+00:00:40.383 --> 00:00:44.051
+Claiming pays the invited wallet directly from escrow. This is the
+
+00:00:44.051 --> 00:00:47.719
+actual browser run, and its transaction receipt is included.
+
+00:00:48.719 --> 00:00:52.891
+The separate validation run also tried eight invalid actions. Wrong players,
+
+00:00:52.891 --> 00:00:57.063
+replayed moves, early refunds, and duplicate claims were rejected on chain.
+
+00:00:57.063 --> 00:01:01.235
+A read only verifier checks the route and exact payout.
+
+00:01:02.235 --> 00:01:05.695
+Try the game, inspect the source, and replay the proof. Built
+
+00:01:05.695 --> 00:01:09.154
+with MagicBlock for Solana Blitz. Devnet only. This verifies valid play,
+
+00:01:09.154 --> 00:01:12.614
+not human identity.

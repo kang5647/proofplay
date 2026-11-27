@@ -1,0 +1,11 @@
+{
+  "builtAt": "2026-11-25T16:14:07.058Z",
+  "toolchain": "Agave cargo-build-sbf 3.1.9, platform-tools v1.52, Anchor 1.0.2, ephemeral-rollups-sdk 0.16.2",
+  "files": {
+    "program/src/lib.rs": "f7957f07c1494e05d18843711bf1a64d61d2b8337135909ecdf7ce95cd5df2a2",
+    "program/Cargo.toml": "49f1435a33cfc72666ff51a2e104d65fa0473d1cbda14f500d6966927d9b3dd1",
+    "program/Cargo.lock": "10566feb4f345b15cd83f4fc704bb81ca4206455fbee336718c6465a750b3514",
+    "artifacts/proofplay.so": "24362538ed201c540dbef41c9d526102970f928f452754a924543cba172bc844"
+  },
+  "note": "Hashes bind this checked source and recorded artifact. Cross-platform byte-for-byte reproducibility is not asserted."
+}
