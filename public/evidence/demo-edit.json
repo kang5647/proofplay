@@ -1,58 +1,51 @@
 {
-  "durationSeconds": 51,
-  "format": "1920x1080 caption-led edited actual UI captures; silent; timing is editorial, not a latency benchmark",
-  "practice": "Local practice captures of revised UI; no transactions",
+  "durationSeconds": 65.172,
+  "format": "1920x1080 edited actual UI captures; timing is editorial, not a latency benchmark",
+  "narration": "User-selected saved Zoe Quick voice via Fish Audio; synthetic narration",
+  "practice": "Local practice; no transactions",
   "recordedAccount": "AJaeHeu8QwAgBFyG5CvxU4VNuqEP5D8kBD3noJuXt8vW",
-  "originalOnchainRecording": "https://github.com/kang5647/proofplay/releases/download/demo-v1/proofplay-onchain-recording.mp4",
   "scenes": [
     {
       "start": 0,
-      "duration": 5,
-      "label": "01 / PLAYABLE PROTOTYPE",
+      "duration": 6.855,
       "capture": "desktop.png",
-      "caption": "Prepaid game-completion rewards. Try the sample game, or inspect a completed MagicBlock + Solana reward cycle."
+      "narration": "This is ProofPlay. A host sets aside a reward, and the player claims it after completing the game."
     },
     {
-      "start": 5,
-      "duration": 6,
-      "label": "02 / HOST SETUP",
+      "start": 6.855,
+      "duration": 7.227,
       "capture": "host.png",
-      "caption": "One invitation. One reserved reward. The host chooses a player and test reward. Rules, deadlines and fees are visible."
+      "narration": "Start by inviting a wallet and choosing a test reward. The rules and deadline are fixed before the player begins."
     },
     {
-      "start": 11,
-      "duration": 10,
-      "label": "03 / PRACTICE \u2014 LOCAL ONLY",
+      "start": 14.082,
+      "duration": 9.967,
       "capture": "moves",
-      "caption": "Four deliveries. Return within 40 moves. Practice footage, condensed. In funded mode the program checks each move on MagicBlock."
+      "narration": "Here is the sample game in practice mode. Visit four delivery stops, then return to the depot within forty moves. Practice is free and needs no wallet."
     },
     {
-      "start": 21,
-      "duration": 4,
-      "label": "04 / PRACTICE COMPLETE",
+      "start": 24.048,
+      "duration": 8.991,
       "capture": "complete.png",
-      "caption": "28 moves. All four deliveries. This practice did not send transactions. Next: a separate, recorded onchain result."
+      "narration": "This route took twenty-eight moves. In a funded run, MagicBlock checks each move, without asking the player to approve every step."
     },
     {
-      "start": 25,
-      "duration": 10,
-      "label": "05 / RECORDED DEVNET RESULT",
+      "start": 33.04,
+      "duration": 11.36,
       "capture": "claimed.png",
-      "caption": "0.01 test SOL paid to the invited wallet. Existing finalized account, loaded from Solana. This is not a new payout or the practice run."
+      "narration": "Now here is a separate completed run on Solana devnet. The result settled, and the invited player claimed zero point zero one test SOL from escrow."
     },
     {
-      "start": 35,
-      "duration": 10,
-      "label": "06 / TRANSACTION EVIDENCE",
+      "start": 44.4,
+      "duration": 10.338,
       "capture": "evidence.png",
-      "caption": "Deposit \u2192 delegate \u2192 settle \u2192 claim. Four direct receipts, eight rejected invalid actions, source code and a read-only verifier."
+      "narration": "You can inspect the deposit, delegation, settlement, and payout here. Invalid moves, the wrong wallet, and a second claim are rejected."
     },
     {
-      "start": 45,
-      "duration": 6,
-      "label": "07 / SCOPE",
+      "start": 54.738,
+      "duration": 10.434,
       "capture": "rules.png",
-      "caption": "Enforced game rules. Not proof of human skill. Devnet only. The fixed board is bot-solvable. Unaudited; upgrade authority retained."
+      "narration": "This prototype verifies game rules, not human skill. The fixed puzzle can be solved by a bot. Try it yourself, or explore the code."
     }
   ]
 }

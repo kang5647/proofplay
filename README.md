@@ -6,7 +6,7 @@ A host reserves a reward for one invited wallet. The game checks that player’s
 
 The prototype demonstrates a reward rule enforced alongside game rules. It does not establish that players or hosts want this particular puzzle.
 
-[Play the demo](https://kang5647.github.io/proofplay/) · [Watch the 51-second walkthrough](https://kang5647.github.io/proofplay/demo.html) · [MagicBlock documentation](https://docs.magicblock.gg/pages/ephemeral-rollups-ers/how-to-guide/anchor) · [Solana Blitz V10](https://luma.com/hedv5sgh)
+[Play the demo](https://kang5647.github.io/proofplay/) · [Watch the 65-second walkthrough](https://kang5647.github.io/proofplay/demo.html) · [MagicBlock documentation](https://docs.magicblock.gg/pages/ephemeral-rollups-ers/how-to-guide/anchor) · [Solana Blitz V10](https://luma.com/hedv5sgh)
 
 ## The problem and the scope
 
@@ -99,6 +99,6 @@ Built for Solana Blitz V10, 20–27 November 2026, with AI coding assistance. [A
 
 ## Hosting and demo media
 
-Canonical source: https://github.com/kang5647/proofplay . The `main` branch contains source, tests and submission documentation. GitHub Pages serves the built `gh-pages` branch. Demo video binaries are GitHub Release assets under `demo-v1`, outside Git history and outside the source checkout.
+Canonical source: https://github.com/kang5647/proofplay . The `main` branch contains source, tests and submission documentation. GitHub Pages serves the built `gh-pages` branch. Demo video binaries are GitHub Release assets under `demo-v2`, outside Git history and outside the source checkout.
 
 Run `npm ci`, `npm test`, and `npm run build` before publishing the generated `dist/` contents to `gh-pages`. `deployment/pages-workflow.yml` preserves the Actions workflow template; it is not active because the current GitHub authorization lacks workflow-write scope. If enabling Actions later, move it to `.github/workflows/pages.yml` with appropriate authorization and switch Pages to workflow deployment.
