@@ -1,0 +1,401 @@
+{
+  "verified": true,
+  "network": "solana-devnet",
+  "er": "https://devnet-as.magicblock.app",
+  "program": "CDszfAGqEWTviKM6m49Gqy6D39BwDFwYDsrSYc49hw3R",
+  "sponsor": "Ga2ca6c9KT3k588zJEKiJFPwKa449G67bnNzW66EsT9s",
+  "recipient": "JChVyWV5dHWc45hTYZcLNkPU3m2xkFG8i9LLqArUMeqF",
+  "transactions": [
+    {
+      "label": "Fund isolated devnet demo wallets",
+      "signature": "3irTWpnkzrMd3PTH4MRvBxsLhL4r8hKGGPnCuwErLDQwBzya2xspYjZjpF4KiLtCYF1FtDWAJqvVkgDpbeGHgXvT",
+      "ephemeral": false
+    },
+    {
+      "label": "Reward escrowed for invited player",
+      "signature": "3REsKKk2mKdfnhGcRHNnVzcebGgBgHCTrgADU5RJZyidS3L58zcxNmo7RKEpJq7gLUVLobaQDuEDJ3HjKh5pc76k",
+      "ephemeral": false
+    },
+    {
+      "label": "Player authorizes scoped session key",
+      "signature": "3wKhamyY5AMuqBfx7NrXv7tUJE39wWh6JGxx6p8WCoNUsk6nWGVDVYF71RqWf5hA9NPXiwsNvwia5nbNa4jPGxAE",
+      "ephemeral": false
+    },
+    {
+      "label": "Challenge delegated to MagicBlock Asia",
+      "signature": "CLUJYiSxSGeVL1Kge9AGnbzf8oyCA66SYCtvKe8AJj8bS9brAzSTHxR4f1vFNxj7eXErnL6qdcdQLpjMyQVpqpq",
+      "ephemeral": false
+    },
+    {
+      "label": "Move 1 / 28",
+      "signature": "2c7Vje6bL5FcN4yWZssjuKhnBmiSPnMiunFTj62B2AmbDWcbajnxcdDbkt6ifCQxgrBor5pLxcgQeNff8rXYnsoV",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 2 / 28",
+      "signature": "xgk9Jnpey7Nzdn5ncxWFCq3YFXnzZxJ9HzTkEs8FU9YPz7SUJdHMfw9ZR4BMMYb9jfB4stStnkjGXwaKvYytMmb",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 3 / 28",
+      "signature": "jj4LJyuUXqf1S6Z4YbXdHtRYzTH1L91EmqToUnY5oDioeiHdxDqJhWiTpCJjjSxAPVQfZJ78wB6PFDSr2gYSi2L",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 4 / 28",
+      "signature": "5fSFWLrdEuV6RSVqPRf6uVWyvQriPAwUsbsQd96c9GGu3JjHLqhin6sqoZtQvyBbGaKEPAseZ5uFcrYngLod9Dg2",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 5 / 28",
+      "signature": "43bha2Pdm4SCQXZ9X3TejMUBxA6T5fTcA2E9E7GgDc1TK4p4A2XUjHgkizZLDyBhrDhkEcGcSt7zNPtPdEfthR6M",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 6 / 28",
+      "signature": "5k65qxoNng3y2TNnzwdE5ApaHiQ1oUKmQ9oXRHVyPN1waPRKDhSqdnsw5fsXJTvB3hZevHrAxRazwt5TNWvTAhVj",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 7 / 28",
+      "signature": "nMqp7TkfdYZ5P9mx7mNLJWMzCXrSjxAR7DQjw5JTUGZCtobs8LwTWy1x2LkZkmbQdx2xioMqfBFmYo2NYzcVDJM",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 8 / 28",
+      "signature": "2AkjqvcLDseUgKHXzdbe818t2P9ne2bgs5nwHXFN2G3iyGspQFcdjuCFACXFS7ALkv67gvkJBp5hoKjeomCjsypp",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 9 / 28",
+      "signature": "62FTdejz25pf31ZQ4bUL6yKLiceF718rSdYaPtT7pm9Ez97hZuvyr2S3WwGAggSk77iUB5xpL1rwRQX6VdPYfCyp",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 10 / 28",
+      "signature": "4WBWHn6cTLWUw8ieizJciH6ywGzCYDq4pQpZXVcdSFK39arwbFgkG6W1aMPnrabbMjCFMW4x1g4CHuRijP7npTJe",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 11 / 28",
+      "signature": "2zAipsSgx6yfnJQb24yCHdQbBSrmCBAFxeajgyUMRG17ztf1DXC1bcfg5GUKNjSsq8Kn6FVTANXmwHThWkzdq7Gr",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 12 / 28",
+      "signature": "3t2xjxpD2pLMwVCssidSJrREq8aLxCSAr3ZwdLghvMBS5tuu2H9dsQNcogP8qH6BBsaERLYPBpkb7Sfmat5qnTez",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 13 / 28",
+      "signature": "2dJhi2YVCd5BLAazH8nd3XJLCB4PNR6TeNVSA2aiAeyW1ntr449re8gka8f4t8kcBUC4Tdc892jpVpH4CEkDf4B2",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 14 / 28",
+      "signature": "2dAm2TzoVG6PJuerBhZCUuUoXoQ1hawp97yHJh2ndxYevd4yFrbB9DjvVYBC7dtq2j2sdgdWLEFhZhR1wZ5MxM4y",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 15 / 28",
+      "signature": "ztZDtuL3gZVyTeyawQmDQwdTdDKWwBQq1wEQFu2L9GrdsUZCg1PrR7Cgrx9PXmyWf7KS5Dgi9e8iq4w1cFj5K8f",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 16 / 28",
+      "signature": "NHuvDUT9uHfrqLv1mqsYwTVuh6MEw4EYVYy7M9YBehRZ6FsW22f9cpUHoM4KJfxvNEBgsbbvk4TXbxTquPRiGAz",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 17 / 28",
+      "signature": "4VpejPbhJ949z865DPFvJbKbjRpDFEPUYeJYxvUn2UzgyWnzR2Zn4fgUicx4ZZckGPsuHc7nj7tuytXDPiF9SiSx",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 18 / 28",
+      "signature": "5smh6bBTQVHx7xkHcQn7Jp5Y7saByXsfMFRf2HcdZND5XKLWh4WnncXx1PcoYryKTF1Zwz57JRB5ZF3s415yNFrv",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 19 / 28",
+      "signature": "3U3Lqm4K9YqWgDstdx7Sn2s5EMJ3eHBnykLVWRxRMiAqCHoVtsWSRczx19TXyq13K232ttEEiYEEURwnkaA64MTo",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 20 / 28",
+      "signature": "39UUFkoDjvUPpR4nKsPhM7zzuCp42V58qkwMk7LCqGbRQ6CvhY9AbSV8QraLXRNdtn7vK5bgKJHPUgYrigESPzf",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 21 / 28",
+      "signature": "5mNpsZvihnn6W1wigu1Z5hmtYHXFoe4Cxig8qCxUGThq6hVLyHs2tRSoDYKcQNFuBWCRtMvFJ2dfkayLk9psSkY9",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 22 / 28",
+      "signature": "448Dpnrw1AVWmLqYrg6TJ2bzgE5wZ457c1HXL59wifspBmdt9eyeribTYfjuh8uDK4duhbRc2iG26wLu4RMideS1",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 23 / 28",
+      "signature": "298jxAL9zhNmCk5qFCHZ9LHyDZYMy17CRs7LpQXh15Cw4W2TdrxKUuWpLB7zKNfvLVxJAczNMAZbhsXAVehpuktV",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 24 / 28",
+      "signature": "cEoiBzsoy7miaot575c6dD49US7r3R1stwpNfLqSF2hgL5VGw5V2MZDmXSTsBgHauqA1ESpbfGgzEJvMt8WWY1t",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 25 / 28",
+      "signature": "KNDZ1kVLaM7MjxJpnKUoGWmKCbQ31dvYhb4JXG5ieFJhYNi5EpkZ34AA7qaF3A8QKJKBDCdzu1NGLuRf5nUCbtj",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 26 / 28",
+      "signature": "4d5ZZW7MgFtussK6URR3xKbyggQS1ztvdagVfZGdgfAEWGLChGczhfPHqoWgJRfyPbLox1AMN8WFi7L4ZKfTqdjU",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 27 / 28",
+      "signature": "4WhL9uYA68PTDA2g6rFarPAka2brHrguRPVyCS82jRaHYPbDm7KHr3prpmVaQSbFFXzZ3bgCcqivm2r3khRyYgjr",
+      "ephemeral": true
+    },
+    {
+      "label": "Move 28 / 28",
+      "signature": "3fQZtmGALn7u14qr4kBvid1W33cKDEK2P36JXzTbh5MkNrvRzKkNmPwTRcaxRiTpxbHfrmgMoiW8URxuFzkVmJbo",
+      "ephemeral": true
+    },
+    {
+      "label": "Earned result committed and undelegated",
+      "signature": "26RAGkAMSxdiCh1pu6PoUugiEAWbBjQizP1zd58tbgGjRbvyk5RMA2ii6zsW5PF9zxJTNxKBFx88KucunQs7YA1D",
+      "ephemeral": true
+    },
+    {
+      "label": "Escrowed reward paid to invited player",
+      "signature": "3EXUQZzdL8mksen43Mke8UZiaLnw6tLBGpXCNw3etwMBU29iZFUB9RakV9FPohvGEWqfqrRS38UABL9RXZYx64EC",
+      "ephemeral": false
+    }
+  ],
+  "rejections": [
+    {
+      "label": "Sponsor cannot refund a live invitation",
+      "signature": "3nxA4e9sJsXKKhwePcw8fdt4swioEzehhjTvTUFK9YBukkvcS78bY3fLinbyFGUkqRfMgJDd3uhnaJS8GDGstCLv",
+      "ephemeral": false,
+      "error": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 6009
+          }
+        ]
+      }
+    },
+    {
+      "label": "An uninvited wallet cannot activate",
+      "signature": "3jLr7LiX1NDUr8YsTCAr6TPY8kbLqFGu3DMB9kC4SrAZxgAWH4os2qdbSZwUNTzbMUxc7GPeijBRSGkMYzNwUibW",
+      "ephemeral": false,
+      "error": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 2001
+          }
+        ]
+      }
+    },
+    {
+      "label": "Unrelated signer cannot move the courier",
+      "signature": "9ttWsBraJRF66m4NPSqcwoKHAWTbBbhse3jpByWfLL8sxq86iYULRtgNKgeaMGryJaxdPZ72SVRGhogoBZ3pQ9A",
+      "ephemeral": true,
+      "error": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 6002
+          }
+        ]
+      }
+    },
+    {
+      "label": "Illegal move across the board edge is rejected",
+      "signature": "5aWGh3uA9ZGqNFvmB8ZEve8HJvG9MhbWFx528aHotS3vXQ3iXp8vQjpQ63RjeLY3AnBo6eZTrpN8iBBqZ7JuWcvj",
+      "ephemeral": true,
+      "error": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 6007
+          }
+        ]
+      }
+    },
+    {
+      "label": "Replayed move sequence is rejected",
+      "signature": "3SXA2Sa6xvZYEigknPyEMjCYBptNuP5zJSvNrNrb3tocieq2ZfoxKwdMh7pddnigq8BfnrvrXJ2MWN1mF4mmpNSK",
+      "ephemeral": true,
+      "error": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 6005
+          }
+        ]
+      }
+    },
+    {
+      "label": "Sponsor cannot take an earned reward",
+      "signature": "4umiZwgQ6UYYEZvWEcKtwjUgxggk724ZP8FfbLPfgUWpawDoGjhJQsXago62MwRZJtarqiwtcU3s2uFX83RMDwUs",
+      "ephemeral": false,
+      "error": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 6009
+          }
+        ]
+      }
+    },
+    {
+      "label": "Wrong wallet cannot claim the player reward",
+      "signature": "2q3kb8b8DZqZuebiYpad49RoReZufkkFB4s9A6Z8xSoHZtBxk9Zaiebb2AHQzTdgnD8CmFRqZDRnq8rfnRdGGAiv",
+      "ephemeral": false,
+      "error": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 2001
+          }
+        ]
+      }
+    },
+    {
+      "label": "Duplicate payout is rejected",
+      "signature": "5t5QmwuxtmQctJ5r4DpngJMBCBH1ujRELU9eey8MEtsowfHbXqU72uTg8rcPCjgZseftaUr3ci89XaaxAHCyEv3q",
+      "ephemeral": false,
+      "error": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 6008
+          }
+        ]
+      }
+    }
+  ],
+  "createdAt": "2026-11-25T16:16:59.526Z",
+  "challenge": "AJaeHeu8QwAgBFyG5CvxU4VNuqEP5D8kBD3noJuXt8vW",
+  "nonce": "1795623420313",
+  "reward": 10000000,
+  "route": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    0,
+    0,
+    2,
+    2,
+    3,
+    3,
+    3
+  ],
+  "moveTimingsMs": [
+    63,
+    36,
+    33,
+    34,
+    54,
+    27,
+    33,
+    35,
+    40,
+    27,
+    57,
+    37,
+    45,
+    31,
+    119,
+    45,
+    25,
+    30,
+    43,
+    28,
+    28,
+    27,
+    60,
+    33,
+    43,
+    74,
+    42,
+    28
+  ],
+  "timingScope": "send plus confirmation; one run, not a benchmark",
+  "recipientBalanceBeforeClaim": 46990000,
+  "claimSignature": "3EXUQZzdL8mksen43Mke8UZiaLnw6tLBGpXCNw3etwMBU29iZFUB9RakV9FPohvGEWqfqrRS38UABL9RXZYx64EC",
+  "recipientBalanceAfterClaim": 56985000,
+  "finalState": {
+    "sponsor": "Ga2ca6c9KT3k588zJEKiJFPwKa449G67bnNzW66EsT9s",
+    "recipient": "JChVyWV5dHWc45hTYZcLNkPU3m2xkFG8i9LLqArUMeqF",
+    "session": "BSCPddB5dacpTSKynX4Dk59AHyGJdg9PmBmMB1Ram7rY",
+    "nonce": "1795623420313",
+    "reward": 10000000,
+    "expires": 1795709820,
+    "position": 42,
+    "steps": 28,
+    "delivered": 15,
+    "status": 4,
+    "bump": 255,
+    "moves": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      0,
+      0,
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    "delegated": false,
+    "address": "AJaeHeu8QwAgBFyG5CvxU4VNuqEP5D8kBD3noJuXt8vW",
+    "lamports": 1529080
+  },
+  "completedAt": "2026-11-25T16:17:14.524Z"
+}

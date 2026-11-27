@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Prepaid game-completion rewards. Try the sample game, or inspect a completed MagicBlock + Solana reward cycle.
+
+00:00:05.000 --> 00:00:11.000
+One invitation. One reserved reward. The host chooses a player and test reward. Rules, deadlines and fees are visible.
+
+00:00:11.000 --> 00:00:21.000
+Four deliveries. Return within 40 moves. Practice footage, condensed. In funded mode the program checks each move on MagicBlock.
+
+00:00:21.000 --> 00:00:25.000
+28 moves. All four deliveries. This practice did not send transactions. Next: a separate, recorded onchain result.
+
+00:00:25.000 --> 00:00:35.000
+0.01 test SOL paid to the invited wallet. Existing finalized account, loaded from Solana. This is not a new payout or the practice run.
+
+00:00:35.000 --> 00:00:45.000
+Deposit → delegate → settle → claim. Four direct receipts, eight rejected invalid actions, source code and a read-only verifier.
+
+00:00:45.000 --> 00:00:51.000
+Enforced game rules. Not proof of human skill. Devnet only. The fixed board is bot-solvable. Unaudited; upgrade authority retained.
